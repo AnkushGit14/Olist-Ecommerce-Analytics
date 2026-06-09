@@ -2,10 +2,10 @@
   <img src="images/02_rfm_segmentation.png" alt="E-Commerce Analytics" width="800"/>
 </p>
 
-<h1 align="center">E-Commerce Business Intelligence â€” Production Analytics</h1>
+<h1 align="center">E-Commerce Business Intelligence - Production Analytics</h1>
 
 <p align="center">
-  <strong>RFM Segmentation â€¢ Cohort Retention â€¢ Delivery SLA Monitoring â€¢ Seller Scorecards</strong><br>
+  <strong>RFM Segmentation • Cohort Retention • Delivery SLA Monitoring • Seller Scorecards</strong><br>
   <em>100K+ orders | 9 relational tables | The analytics a real e-commerce company actually needs</em>
 </p>
 
@@ -51,7 +51,7 @@
 
 ---
 
-## Analysis Deep-Dive
+## 🔍 Analysis Deep-Dive
 
 ### 1. Revenue & Growth KPIs
 
@@ -60,7 +60,7 @@
 - Revenue shows clear upward trajectory from Q1 2017 through mid-2018
 - Order volume peaked in late 2017, suggesting marketplace growth maturation
 - AOV remains stable around R$137, indicating consistent pricing strategy
-- **96.5% of orders are successfully delivered** â€” strong fulfillment infrastructure
+- **96.5% of orders are successfully delivered** - strong fulfillment infrastructure
 
 ---
 
@@ -73,12 +73,12 @@
 - **Frequency:** How often they purchase (higher = better)
 - **Monetary:** How much they spend (higher = better)
 
-**Key Finding:** The marketplace has a **retention problem**. Most customers are classified as "New" or "Lost" â€” meaning the vast majority buy once and never return. This is critical for any subscription or marketplace business.
+**Key Finding:** The marketplace has a **retention problem**. Most customers are classified as "New" or "Lost" - meaning the vast majority buy once and never return. This is critical for any subscription or marketplace business.
 
 **Business Action:**
-- ðŸŽ¯ **Champions & Loyal:** Send exclusive offers and early access to new products
-- âš ï¸ **At Risk:** Trigger win-back email campaigns with personalized discounts
-- ðŸ”´ **Lost Customers:** Re-engagement campaigns or written-off from active targeting
+- 🎯 **Champions & Loyal:** Send exclusive offers and early access to new products
+- ⚠️ **At Risk:** Trigger win-back email campaigns with personalized discounts
+- 🔴 **Lost Customers:** Re-engagement campaigns or written-off from active targeting
 
 ---
 
@@ -88,9 +88,9 @@
 
 This heatmap shows **what percentage of customers from each monthly cohort returned in subsequent months.**
 
-**Key Finding:** Retention drops dramatically after Month 0 (first purchase). Almost no cohort retains more than 1-3% of customers beyond Month 1. This confirms the RFM finding â€” this is a **one-time purchase** marketplace, not a recurring revenue business.
+**Key Finding:** Retention drops dramatically after Month 0 (first purchase). Almost no cohort retains more than 1-3% of customers beyond Month 1. This confirms the RFM finding - this is a **one-time purchase** marketplace, not a recurring revenue business.
 
-**Business Action:** Implement post-purchase engagement (reviews â†’ rewards â†’ repeat purchase incentives)
+**Business Action:** Implement post-purchase engagement (reviews  →  rewards  →  repeat purchase incentives)
 
 ---
 
@@ -98,10 +98,10 @@ This heatmap shows **what percentage of customers from each monthly cohort retur
 
 <p align="center"><img src="images/04_delivery_sla.png" alt="Delivery SLA" width="800"/></p>
 
-- **92.6% on-time delivery** â€” decent but the 7.4% late deliveries cause measurable customer dissatisfaction
-- Median delivery is **10 days** â€” competitive for Brazilian e-commerce
+- **92.6% on-time delivery** - decent but the 7.4% late deliveries cause measurable customer dissatisfaction
+- Median delivery is **10 days** - competitive for Brazilian e-commerce
 - **Geographic disparity:** Northern and northeastern states experience significantly longer delivery times
-- Most deliveries arrive **before the promised date** â€” the company over-estimates delivery time as a buffer
+- Most deliveries arrive **before the promised date** - the company over-estimates delivery time as a buffer
 
 ---
 
@@ -110,7 +110,7 @@ This heatmap shows **what percentage of customers from each monthly cohort retur
 <p align="center"><img src="images/05_satisfaction_drivers.png" alt="Satisfaction Drivers" width="800"/></p>
 
 **The #1 finding:** Late deliveries **directly cause bad reviews.**
-- On-time orders average **4.23â˜…** while late orders average **2.51â˜…** â€” a massive 1.72-point gap
+- On-time orders average **4.23★** while late orders average **2.51★** - a massive 1.72-point gap
 - 1-star reviews correlate with 20+ day delivery times
 - **Business Action:** Reducing late deliveries by even 3% could significantly improve platform review scores
 
@@ -122,7 +122,7 @@ This heatmap shows **what percentage of customers from each monthly cohort retur
 
 - **Health & Beauty, Watches, and Bed/Bath** are top revenue categories
 - The bubble chart reveals interesting outliers: some high-priced categories have lower satisfaction scores
-- Freight cost as a percentage of item price varies significantly â€” optimization opportunity
+- Freight cost as a percentage of item price varies significantly - optimization opportunity
 
 ---
 
@@ -132,7 +132,7 @@ This heatmap shows **what percentage of customers from each monthly cohort retur
 
 - Clear negative correlation between delivery time and review scores
 - Seller on-time delivery rates vary widely (40% to 100%)
-- **Business Action:** Introduce seller tier systems â€” reward top performers, coach underperformers, and delist consistently poor sellers
+- **Business Action:** Introduce seller tier systems - reward top performers, coach underperformers, and delist consistently poor sellers
 
 ---
 
@@ -140,13 +140,13 @@ This heatmap shows **what percentage of customers from each monthly cohort retur
 
 <p align="center"><img src="images/08_geographic_analysis.png" alt="Geographic Analysis" width="800"/></p>
 
-- **SÃ£o Paulo (SP)** dominates both as a buyer and seller market
+- **São Paulo (SP)** dominates both as a buyer and seller market
 - **Southeast Brazil** generates the majority of revenue
 - Expansion opportunity: Northern states have low penetration but growing demand
 
 ---
 
-## SQL Highlights
+## 🗃️ SQL Highlights
 
 The `sql/ecommerce_analytics.sql` file contains **8  queries** demonstrating:
 
@@ -180,29 +180,29 @@ FROM MonthlyRevenue;
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 Olist-Ecommerce-Analytics/
-â”œâ”€â”€ data/                                       # 9 relational CSV tables
-â”‚   â”œâ”€â”€ olist_orders_dataset.csv                # 99K orders
-â”‚   â”œâ”€â”€ olist_order_items_dataset.csv           # 112K line items
-â”‚   â”œâ”€â”€ olist_order_payments_dataset.csv        # 103K payments
-â”‚   â”œâ”€â”€ olist_order_reviews_dataset.csv         # 99K reviews
-â”‚   â”œâ”€â”€ olist_customers_dataset.csv             # 99K customers
-â”‚   â”œâ”€â”€ olist_products_dataset.csv              # 32K products
-â”‚   â”œâ”€â”€ olist_sellers_dataset.csv               # 3K sellers
-â”‚   â”œâ”€â”€ olist_geolocation_dataset.csv           # Geo coordinates
-â”‚   â””â”€â”€ product_category_name_translation.csv   # PTâ†’EN translation
-â”œâ”€â”€ notebooks/
-â”‚   â””â”€â”€ ecommerce_analytics.py                  # Full production pipeline
-â”œâ”€â”€ sql/
-â”‚   â””â”€â”€ ecommerce_analytics.sql                 # 8 advanced queries
-â”œâ”€â”€ images/                                      # 8 publication-quality charts
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
+├── data/                                       # 9 relational CSV tables
+│‚   ├── olist_orders_dataset.csv                # 99K orders
+│‚   ├── olist_order_items_dataset.csv           # 112K line items
+│‚   ├── olist_order_payments_dataset.csv        # 103K payments
+│‚   ├── olist_order_reviews_dataset.csv         # 99K reviews
+│‚   ├── olist_customers_dataset.csv             # 99K customers
+│‚   ├── olist_products_dataset.csv              # 32K products
+│‚   ├── olist_sellers_dataset.csv               # 3K sellers
+│‚   ├── olist_geolocation_dataset.csv           # Geo coordinates
+│‚   └── product_category_name_translation.csv   # PT → EN translation
+├── notebooks/
+│‚   └── ecommerce_analytics.py                  # Full production pipeline
+├── sql/
+│‚   └── ecommerce_analytics.sql                 # 8 advanced queries
+├── images/                                      # 8 publication-quality charts
+├── .gitignore
+├── requirements.txt
+├── LICENSE
+└── README.md
 ```
 
 ---
@@ -218,14 +218,14 @@ cd notebooks && python ecommerce_analytics.py
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-**Ankush Kumar Jaiswal** â€” NIT Raipur | Data Analyst
+**Ankush Kumar Jaiswal** - NIT Raipur | Data Analyst
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ankush-jaiswal-nitrr/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github)](https://github.com/AnkushGit14)
 
 ---
 
-## License
+## 📄 License
 This project is licensed under the MIT License.
